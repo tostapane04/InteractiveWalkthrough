@@ -1,0 +1,11 @@
+# Packaged builds belong on GitHub Releases, not in the repo
+*.zip
+*.exe
+*.pdb
+Windows/
+Builds/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
